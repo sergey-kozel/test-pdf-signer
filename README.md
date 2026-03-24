@@ -1,10 +1,16 @@
-# Welcome to React Router!
+# PDF Signer (Test Task)
 
-A modern, production-ready template for building full-stack React applications using React Router.
-
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+This is a test task for signing PDF files, built using the **Vite + React Router v7** template.
 
 ## Features
+
+- 📄 **PDF Signing**: Adds a visual "FAKE SIGNED" mark to every page of the uploaded PDF.
+- 📱 **Mobile First**: Automatically opens the signed file in the system PDF viewer on mobile devices.
+- 🎨 **Modern UI**: Clean Tailwind CSS interface with dark mode support and file selection indication.
+- 📦 **pdf-lib**: Uses the powerful pdf-lib library for server-side PDF manipulation.
+- 🏗️ **Shared UI**: Extracted common UI components and icons for easy maintainability.
+
+## Getting Started
 
 - 🚀 Server-side rendering
 - ⚡️ Hot Module Replacement (HMR)
